@@ -24,7 +24,15 @@
 | :---: | :---: | :---: | :---: |
 | <img src="assets/screenshots/add_transaction_screen(1).png" width="200" alt="ثبت تراکنش جدید"/> | <img src="assets/screenshots/transaction_edit_screen.png" width="200" alt="ویرایش تراکنش"/> | <img src="assets/screenshots/delete_transaction_screen.png" width="200" alt="دیالوگ حذف تراکنش"/> | <img src="assets/screenshots/information_screen(1).png" width="200" alt="گزارش مالی و نمودار میله‌ای"/> |
 
-یک ویدیوی کوتاه از کارکرد اپلیکیشن هم در مخزن قرار دارد: [ویدیوی دموی اپلیکیشن](assets/screenshots/A_short_video_of_the_application.mp4).
+## دموی اپلیکیشن
+
+<p align="center">
+  <img src="assets/screenshots/app_demo.gif" width="260" alt="دموی کارکرد اپلیکیشن مدیریت مالی"/>
+</p>
+
+<p align="center">
+  <a href="assets/screenshots/A_short_video_of_the_application.mp4">دانلود فایل ویدیویی MP4 (۰.۹ مگابایت)</a>
+</p>
 
 ## امکانات اصلی
 

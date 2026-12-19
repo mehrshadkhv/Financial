@@ -22,7 +22,15 @@ A lightweight personal finance tracker built with Flutter for recording daily in
 | :---: | :---: | :---: | :---: |
 | <img src="assets/screenshots/add_transaction_screen(1).png" width="200" alt="Add Transaction"/> | <img src="assets/screenshots/transaction_edit_screen.png" width="200" alt="Edit Transaction"/> | <img src="assets/screenshots/delete_transaction_screen.png" width="200" alt="Delete Transaction Dialog"/> | <img src="assets/screenshots/information_screen(1).png" width="200" alt="Financial Summary and Bar Chart"/> |
 
-A short walkthrough recording is also available in the repository: [App Demo Video](assets/screenshots/A_short_video_of_the_application.mp4).
+## App Demo
+
+<p align="center">
+  <img src="assets/screenshots/app_demo.gif" width="260" alt="Financial App Walkthrough Demo"/>
+</p>
+
+<p align="center">
+  <a href="assets/screenshots/A_short_video_of_the_application.mp4">Download MP4 demo (0.9 MB)</a>
+</p>
 
 ## Key Features
 
